@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+:root {
+  --ff-primary: 'Bricolage Grotesque', sans-serif;
+
+  --fw-regular: 400;
+  --fw-semi-bold: 500;
+  --fw-bold: 700;
+
+  --fs-300: 0.8125rem;
+  --fs-400: 0.875rem;
+  --fs-500: 0.9375rem;
+  --fs-600: 1rem;
+  --fs-700: 1.875rem;
+  --fs-800: 2.5rem;
+  --fs-900: 3.5rem;
+}
+
+.fs-300 {
+  font-size: var(--fs-300);
+}
+
+.fs-400 {
+  font-size: var(--fs-400);
+}
+
+.fs-500 {
+  font-size: var(--fs-500);
+}
+
+.fs-600 {
+  font-size: var(--fs-600);
+}
+
+.fs-700 {
+  font-size: var(--fs-700);
+}
+
+.fs-800 {
+  font-size: var(--fs-800);
+}
+
+.fs-900 {
+  font-size: var(--fs-900);
+}
+
+.fw-bold {
+  font-weight: var(--fw-bold);
+}
+
+.fw-semi-bold {
+  font-weight: var(--fw-semi-bold);
+}
+
+.fw-regular {
+  font-weight: var(--fw-regular);
+}
+
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+html,
+body{
+    height: 100%;
+}
+
+body {
+  background: #10141c;
+  font-family: var(--ff-primary);
+}
+
+.container {
+  max-inline-size: 1280px;
+  margin: auto;
+  margin-top: 20px;
+}
+
+hgroup {
+  margin-bottom: 20px;
+
+  h1 {
+    color: #FFFFFF;
+  }
+
+  p {
+    color: #BFBDB6;
+  }
+}
+
+.prompt-input {
+  display: grid;
+  overflow: hidden;
+
+  cursor: text;
+
+  max-inline-size: 600px;
+
+  background: #23272d;
+
+  border: 1px solid #282c31;
+  border-radius: 1em;
+
+  --padding: 0.65rem;
+
+  textarea {
+    padding: var(--padding);
+
+    outline: transparent;
+
+    box-sizing: content-box;
+    background: transparent;
+    color: #BFBDB6;
+
+    height: 3lh;
+
+    border: none;
+    resize: none;
+  }
+  
+  .actions{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 0.35rem;
+    padding: var(--padding);
+  }
+
+  button {
+    padding: 0.6em;
+
+    font-size: var(--fs-300);
+    
+    border: none;
+    border-radius: 100dvh;
+
+    background: #e6b450;
+    color: #4c3b1a;
+  }
+}
